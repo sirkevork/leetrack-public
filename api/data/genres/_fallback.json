@@ -1,0 +1,28 @@
+{
+  "genre": "Unknown / Other",
+  "slug": "_fallback",
+  "is_fallback": true,
+  "bpm_range": {"min": 60, "max": 200, "typical": 120},
+  "common_keys": ["C major", "A minor", "G major", "E minor"],
+  "arrangement_template": {
+    "sections": [
+      {"name": "Intro",     "bars": 8,  "description": "Establish sonic identity. Low energy."},
+      {"name": "Verse",     "bars": 16, "description": "Main theme introduced. Medium energy."},
+      {"name": "Chorus",    "bars": 16, "description": "Peak energy. Core musical idea."},
+      {"name": "Verse 2",   "bars": 16, "description": "Variation with new elements."},
+      {"name": "Chorus 2",  "bars": 16, "description": "Return to peak with variation."},
+      {"name": "Outro",     "bars": 8,  "description": "Wind down. Let the track breathe."}
+    ],
+    "total_bars": 80,
+    "typical_duration_seconds": 180
+  },
+  "must_have_instruments": ["Percussion / drums", "Bass element", "Melodic element"],
+  "common_mistakes": [
+    "Track ends abruptly — add a proper outro section",
+    "No energy contrast between sections — vary the arrangement",
+    "Arrangement too repetitive — introduce new elements over time"
+  ],
+  "energy_curve_description": "Low -> build to peak -> contrast section -> return to peak -> wind down",
+  "reference_artists": [],
+  "tags": ["general"]
+}

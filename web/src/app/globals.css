@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--bg-color);
+  --color-surface: var(--surface-color);
+  --color-surface-hover: var(--surface-hover-color);
+  --color-surface-border: var(--surface-border-color);
+
+  --color-primary: var(--primary-color);
+  --color-primary-glow: var(--primary-glow-color);
+  --color-secondary: var(--secondary-color);
+  --color-accent: var(--accent-color);
+  --color-accent-glow: var(--accent-glow-color);
+  
+  --color-foreground: var(--fg-color);
+  --color-muted: var(--muted-color);
+  --color-border-subtle: var(--border-subtle-color);
+
+  --font-sans: var(--font-bricolage), sans-serif;
+  --font-mono: var(--font-plex-mono), monospace;
+
+  /* Custom Animations */
+  --animate-fade-up: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-glow-pulse: glow-pulse 3s ease-in-out infinite;
+
+  @keyframes fade-up {
+    0% {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes glow-pulse {
+    0%, 100% { opacity: 0.5; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.05); }
+  }
+}
+
+/* Light Theme (Default) */
+:root {
+  --bg-color: #f8f9fa;
+  --surface-color: #ffffff;
+  --surface-hover-color: #f0f1f3;
+  --surface-border-color: rgba(11, 19, 43, 0.08);
+
+  /* Pearl Aqua — primary accent */
+  --primary-color: #0496ff;
+  --primary-glow-color: rgba(4, 150, 255, 0.2);
+  /* Dodger Blue — interactive/CTA */
+  --secondary-color: #0496ff;
+  /* Royal Gold — highlights, badges, scores */
+  --accent-color: #f4d35e;
+  --accent-glow-color: rgba(244, 211, 94, 0.25);
+
+  /* Prussian Blue used as text in light mode */
+  --fg-color: #0b132b;
+  /* Dim Grey — muted text */
+  --muted-color: #626868;
+  --border-subtle-color: rgba(11, 19, 43, 0.1);
+
+  --sidebar-bg: #eef0f2;
+  --surface-input: #e4e6ea;
+
+  --background: var(--bg-color);
+  --foreground: var(--fg-color);
+}
+
+/* Dark Theme */
+.dark {
+  /* Prussian Blue — deep background */
+  --bg-color: #0b132b;
+  --surface-color: #131d38;
+  --surface-hover-color: #1a2545;
+  --surface-border-color: rgba(166, 236, 224, 0.08);
+
+  /* Pearl Aqua — primary accent */
+  --primary-color: #a6ece0;
+  --primary-glow-color: rgba(166, 236, 224, 0.25);
+  /* Dodger Blue — interactive/CTA */
+  --secondary-color: #0496ff;
+  /* Royal Gold — highlights, badges, scores */
+  --accent-color: #f4d35e;
+  --accent-glow-color: rgba(244, 211, 94, 0.3);
+
+  --fg-color: #ededed;
+  /* Dim Grey — muted text */
+  --muted-color: #626868;
+  --border-subtle-color: rgba(166, 236, 224, 0.1);
+
+  /* Sidebar: slightly lighter than Prussian Blue */
+  --sidebar-bg: #0e1730;
+  --surface-input: #1a2545;
+
+  --background: var(--bg-color);
+  --foreground: var(--fg-color);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  background-image:
+    linear-gradient(var(--color-border-subtle) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-border-subtle) 1px, transparent 1px);
+  background-size: 64px 64px;
+  background-position: center top;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-hover);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-muted);
+}
+
+/* Utility: hide scrollbar while still allowing scroll */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* ─── Entrance Animations ──────────────────────────────────────────────────── */
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.4s ease-out both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out both;
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.35s ease-out both;
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scale-in {
+  animation: scale-in 0.3s ease-out both;
+}
+
+/* ─── Focus Indicators ─────────────────────────────────────────────────────── */
+
+:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* ─── Reduced Motion ───────────────────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

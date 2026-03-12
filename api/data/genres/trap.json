@@ -1,0 +1,27 @@
+{
+  "genre": "Trap",
+  "slug": "trap",
+  "is_fallback": false,
+  "bpm_range": {"min": 130, "max": 170, "typical": 140},
+  "common_keys": ["C# minor", "D minor", "F minor", "G minor"],
+  "arrangement_template": {
+    "sections": [
+      {"name": "Intro", "bars": 8, "description": "Dark melody loop, atmospheric vinyl crackle."},
+      {"name": "Verse 1", "bars": 16, "description": "808 bass enters with 808 snare & hi-hat rolls."},
+      {"name": "Chorus", "bars": 16, "description": "Full energy, main melody layer + heavy 808 glide."},
+      {"name": "Verse 2", "bars": 16, "description": "Percussion variation, counter melody."},
+      {"name": "Outro", "bars": 8, "description": "Fade out of 808 and main synth."}
+    ],
+    "total_bars": 64,
+    "typical_duration_seconds": 160
+  },
+  "must_have_instruments": ["808 Sub Bass", "Rapid Hi-Hat Rolls (triplets)", "Hard Kick", "Snare / Clap", "Minor Pluck / Synth"],
+  "common_mistakes": [
+    "Straight hi-hats without triplet rolls",
+    "808 bass clashing with kick fundamental frequency",
+    "No variation in percussion across verses"
+  ],
+  "energy_curve_description": "Medium intro -> high verse -> peak chorus -> dynamic breakdown -> wind down",
+  "reference_artists": ["Metro Boomin", "Murda Beatz", "Wheezy", "Southside"],
+  "tags": ["hip-hop", "trap", "urban"]
+}

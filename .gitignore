@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+
+# Next.js / Frontend build outputs
+web/.next/
+web/out/
+web/build/
+dist/
+build/
+*.tsbuildinfo
+
+# Python virtual environments & bytecode
+venv/
+.venv/
+api/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Audio / media / dataset binaries (keep repository lightweight)
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.m4a
+*.ogg
+*.mp4
+*.mov
+
+# Logs & local debug output
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+.cursor/
+.vercel/

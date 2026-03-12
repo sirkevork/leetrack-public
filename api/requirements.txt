@@ -1,0 +1,36 @@
+# ─── Core API ─────────────────────────────────────────────────────────────────
+fastapi==0.110.0
+uvicorn==0.28.0
+pydantic==2.6.4
+
+# ─── Audio Analysis (always installed) ────────────────────────────────────────
+librosa==0.11.0
+soundfile==0.12.1
+pyloudnorm==0.1.1
+numpy==1.26.4
+scipy>=1.11.0,<1.14.0
+requests==2.31.0
+
+# ─── Advanced AI Models (optional — heavy, require GPU for production) ─────────
+# Uncomment the lines below to enable genre classification, instrument detection,
+# mood analysis, and MERT feature extraction.
+#
+# These models are lazy-loaded (only downloaded and loaded on first request).
+# On CPU they are slow — use a GPU instance (RunPod, Modal, Railway GPU, etc.)
+# for production use.
+#
+# transformers>=4.38.0
+# torch>=2.2.0
+# torchaudio>=2.2.0
+# accelerate>=0.27.0
+#
+# Stem separation (requires significant GPU VRAM — ~4GB):
+# demucs>=4.0.1
+
+# ─── Development & Phase 5 Services ──────────────────────────────────────────
+python-multipart==0.0.9
+python-dotenv==1.0.1
+replicate==0.25.1
+supabase==2.4.1
+sentry-sdk[fastapi]==1.43.0
+

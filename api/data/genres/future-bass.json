@@ -1,0 +1,29 @@
+{
+  "genre": "Future Bass",
+  "slug": "future-bass",
+  "is_fallback": false,
+  "bpm_range": {"min": 130, "max": 160, "typical": 150},
+  "common_keys": ["C minor", "F minor", "Ab major", "Eb major"],
+  "arrangement_template": {
+    "sections": [
+      {"name": "Intro", "bars": 8, "description": "Atmospheric pad, subtle pluck preview."},
+      {"name": "Buildup", "bars": 16, "description": "Snare roll, filter sweep, rising pitch."},
+      {"name": "Drop 1", "bars": 16, "description": "Huge supersaws, sidechained 808 sub, vocal chop lead."},
+      {"name": "Breakdown", "bars": 8, "description": "Stripped back pad + piano, emotional breather."},
+      {"name": "Build 2", "bars": 8, "description": "Fast buildup to second drop."},
+      {"name": "Drop 2", "bars": 16, "description": "Drop variation with extra counter-melody or synth layer."},
+      {"name": "Outro", "bars": 8, "description": "Elements fade out over pad."}
+    ],
+    "total_bars": 76,
+    "typical_duration_seconds": 195
+  },
+  "must_have_instruments": ["Supersaw lead", "Sub-bass 808", "Kick & Snare", "Vocal chops", "Atmospheric Pad"],
+  "common_mistakes": [
+    "No vocal chops in the drop",
+    "Only one drop detected — missing breakdown contrast",
+    "Supersaw lacks sidechain compression movement"
+  ],
+  "energy_curve_description": "Low -> steady build -> peak drop -> low breakdown -> second peak -> fade outro",
+  "reference_artists": ["Illenium", "San Holo", "Flume", "Kasbo"],
+  "tags": ["edm", "future-bass", "melodic"]
+}
